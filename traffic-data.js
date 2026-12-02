@@ -41,7 +41,7 @@ window.CORRIDOR_TRAFFIC_DATA = {
 
   modes: {
     all: {
-      chartTitle: "Average Trains per Hour by Time of Day (EST) ? All Trains",
+      chartTitle: "Average Trains per Hour by Time of Day (EST) - All Trains",
       peakHours: [4],      // Hour(s) 0-23 highlighted in gold
       quietHour: 18,       // Hour 0-23 highlighted in gray
       kpis: [
@@ -71,7 +71,7 @@ window.CORRIDOR_TRAFFIC_DATA = {
     },
 
     freight: {
-      chartTitle: "Average Freight Trains per Hour (EST) ? Excluding Amtrak",
+      chartTitle: "Average Freight Trains per Hour (EST) - Excluding Amtrak",
       peakHours: [23],     // Hour(s) 0-23 highlighted in gold
       quietHour: 18,       // Hour 0-23 highlighted in gray
       kpis: [
